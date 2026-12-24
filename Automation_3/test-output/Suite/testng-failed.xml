@@ -3,16 +3,20 @@
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="org.test.qa.HomeTest">
+      <class name="org.test.qa.ProductsTest">
         <methods>
           <include name="verifyAddToCart"/>
-          <include name="setUp"/>
-          <include name="verifyProductTitle"/>
+          <include name="setup"/>
           <include name="tearDown"/>
-          <include name="verifyMenuButton"/>
-          <include name="verifyCartIcon"/>
         </methods>
-      </class> <!-- org.test.qa.HomeTest -->
+      </class> <!-- org.test.qa.ProductsTest -->
+      <class name="org.test.qa.CartTest">
+        <methods>
+          <include name="verifyCartProduct"/>
+          <include name="setup"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- org.test.qa.CartTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->
